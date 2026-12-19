@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cookie-free-analytics",
+    "name": "Cookie Free Analytics",
+    "scriptUrl": "https://www.cookiefreeanalytics.com/cf.js",
+    "embedHtml": "<script defer src=\"https://www.cookiefreeanalytics.com/cf.js\" data-site=\"benchmark.example\"></script>",
+    "notes": "Primary script cf.js auto-loads /cf-engagement.js on page load when data-site is set; both primary script and full pageview transfer (including /cf-engagement.js and /p beacon) are reported."
+  },
+  {
+    "id": "plausible",
+    "name": "Plausible",
+    "scriptUrl": "https://plausible.io/js/script.js",
+    "embedHtml": "<script defer data-domain=\"benchmark.example\" src=\"https://plausible.io/js/script.js\"></script>",
+    "notes": "Legacy canonical /js/script.js endpoint (newer per-site snippets differ)."
+  },
+  {
+    "id": "fathom",
+    "name": "Fathom",
+    "scriptUrl": "https://cdn.usefathom.com/script.js",
+    "embedHtml": "<script defer src=\"https://cdn.usefathom.com/script.js\" data-site=\"ABCDEFGH\"></script>",
+    "notes": "Official Fathom CDN script.js."
+  },
+  {
+    "id": "pirsch",
+    "name": "Pirsch",
+    "scriptUrl": "https://api.pirsch.io/pa.js",
+    "embedHtml": "<script defer src=\"https://api.pirsch.io/pa.js\" id=\"pianjs\" data-code=\"00000000000000000000000000000000\"></script>",
+    "notes": "Official Pirsch pa.js endpoint."
+  },
+  {
+    "id": "openpanel",
+    "name": "OpenPanel",
+    "scriptUrl": "https://openpanel.dev/op1.js",
+    "embedHtml": "<script>window.op=window.op||function(){var n=[];return new Proxy(function(){arguments.length&&n.push([].slice.call(arguments))},{get:function(t,r){return\"q\"===r?n:function(){n.push([r].concat([].slice.call(arguments)))}}})}();window.op(\"init\",{clientId:\"00000000-0000-0000-0000-000000000000\",trackScreenViews:true});</script><script defer async src=\"https://openpanel.dev/op1.js\"></script>",
+    "notes": "Official OpenPanel op1.js CDN endpoint."
+  },
+  {
+    "id": "umami",
+    "name": "Umami",
+    "scriptUrl": "https://cloud.umami.is/script.js",
+    "embedHtml": "<script defer src=\"https://cloud.umami.is/script.js\" data-website-id=\"00000000-0000-0000-0000-000000000000\"></script>",
+    "notes": "Official Umami Cloud script.js endpoint."
+  },
+  {
+    "id": "simple-analytics",
+    "name": "Simple Analytics",
+    "scriptUrl": "https://scripts.simpleanalyticscdn.com/latest.js",
+    "embedHtml": "<script async src=\"https://scripts.simpleanalyticscdn.com/latest.js\"></script>",
+    "notes": "Official Simple Analytics latest.js CDN endpoint."
+  },
+  {
+    "id": "matomo",
+    "name": "Matomo",
+    "scriptUrl": "https://cdn.matomo.cloud/matomo.js",
+    "embedHtml": "<script>var _paq=window._paq=window._paq||[];_paq.push([\"trackPageView\"]);_paq.push([\"setTrackerUrl\",\"https://cdn.matomo.cloud/matomo.php\"]);_paq.push([\"setSiteId\",\"1\"]);</script><script async src=\"https://cdn.matomo.cloud/matomo.js\"></script>",
+    "notes": "Official Matomo Cloud standard matomo.js (core tracker without demo-only plugins)."
+  },
+  {
+    "id": "ga4",
+    "name": "Google Analytics 4 (gtag.js)",
+    "scriptUrl": "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX",
+    "embedHtml": "<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX\"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\"js\",new Date());gtag(\"config\",\"G-XXXXXXXXXX\");</script>",
+    "notes": "Canonical placeholder measurement ID G-XXXXXXXXXX; real properties with Ads/GTM tags may be larger."
+  }
+]

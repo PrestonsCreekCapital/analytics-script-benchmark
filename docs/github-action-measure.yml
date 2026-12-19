@@ -1,0 +1,41 @@
+name: Quarterly Analytics Script Benchmark
+
+on:
+  schedule:
+    # Run on the 1st of Jan, Apr, Jul, Oct at 06:00 UTC
+    - cron: "0 6 1 1,4,7,10 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Lighthouse CLI
+        run: npm install -g lighthouse
+
+      - name: Run benchmark
+        run: node scripts/measure.mjs
+
+      - name: Open Pull Request with updated dataset
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "data: quarterly analytics script benchmark refresh"
+          author: "Prestons Creek Capital <hello@cookiefreeanalytics.com>"
+          committer: "Prestons Creek Capital <hello@cookiefreeanalytics.com>"
+          title: "Quarterly analytics script benchmark refresh"
+          body: |
+            Automated quarterly re-measurement of all 9 analytics vendor scripts via `scripts/measure.mjs`.
+            Review the updated `data/*.csv` and `data/*.json` files and update the summary table in `README.md` before merging.
+          branch: chore/quarterly-benchmark-refresh

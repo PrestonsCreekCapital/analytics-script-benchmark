@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T02:48:55.486Z",
+  "vantage": {
+    "city": "Dinkelsbühl",
+    "region": "Bavaria",
+    "country": "DE",
+    "asn_org": "AS3320 Deutsche Telekom AG",
+    "timezone": "Europe/Berlin"
+  },
+  "tools": {
+    "node": "v24.24.0",
+    "curl": "curl 8.14.1 (x86_64-pc-linux-gnu) libcurl/8.14.1 OpenSSL/3.5.10 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10",
+    "chrome": "Google Chrome 157.0.8103.78",
+    "lighthouse": "13.6.0"
+  },
+  "config": {
+    "network_runs_per_vendor": 20,
+    "lighthouse_runs_per_vendor": 5
+  },
+  "baseline_lighthouse": {
+    "runs": 5,
+    "tbt_ms": 0,
+    "tbt_runs_ms": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "script_eval_ms": 0
+  },
+  "transparency": {
+    "cfa_cf_engagement_js": {
+      "url": "https://www.cookiefreeanalytics.com/cf-engagement.js",
+      "raw_bytes": 3247,
+      "gzip_9_n_bytes": 1439,
+      "brotli_11_bytes": 1272,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 1558
+    }
+  },
+  "results": [
+    {
+      "date": "2026-12-19",
+      "vendor_id": "cookie-free-analytics",
+      "vendor": "Cookie Free Analytics",
+      "script_url": "https://www.cookiefreeanalytics.com/cf.js",
+      "http_status": 200,
+      "raw_bytes": 1940,
+      "gzip_9_n_bytes": 1191,
+      "brotli_11_bytes": 974,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 1274,
+      "total_page_transfer_bytes": 3659,
+      "request_count": 3,
+      "cookies_set": 0,
+      "dns_ms": 0.56,
+      "dns_p95_ms": 0.62,
+      "tls_ms": 317.82,
+      "tls_p95_ms": 421.12,
+      "dns_tls_ms": 318.48,
+      "dns_tls_p95_ms": 421.76,
+      "ttfb_ms": 438.94,
+      "ttfb_p95_ms": 540.96,
+      "total_fetch_ms": 439.02,
+      "total_fetch_p95_ms": 541.09,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Primary script cf.js auto-loads /cf-engagement.js on page load when data-site is set; both primary script and full pageview transfer (including /cf-engagement.js and /p beacon) are reported.",
+      "_detail": {
+        "effective_url": "https://www.cookiefreeanalytics.com/cf.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://www.cookiefreeanalytics.com/cf.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 1672,
+            "failed": false
+          },
+          {
+            "url": "https://www.cookiefreeanalytics.com/p",
+            "method": "POST",
+            "resourceType": "Fetch",
+            "status": 204,
+            "transferBytes": 250,
+            "failed": false
+          },
+          {
+            "url": "https://www.cookiefreeanalytics.com/cf-engagement.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 1737,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "plausible",
+      "vendor": "Plausible",
+      "script_url": "https://plausible.io/js/script.js",
+      "http_status": 200,
+      "raw_bytes": 2841,
+      "gzip_9_n_bytes": 1285,
+      "brotli_11_bytes": 1122,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 1271,
+      "total_page_transfer_bytes": 1921,
+      "request_count": 1,
+      "cookies_set": 0,
+      "dns_ms": 0.48,
+      "dns_p95_ms": 0.59,
+      "tls_ms": 22,
+      "tls_p95_ms": 26.5,
+      "dns_tls_ms": 22.62,
+      "dns_tls_p95_ms": 27.14,
+      "ttfb_ms": 31.55,
+      "ttfb_p95_ms": 36.27,
+      "total_fetch_ms": 31.63,
+      "total_fetch_p95_ms": 36.33,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Legacy canonical /js/script.js endpoint (newer per-site snippets differ).",
+      "_detail": {
+        "effective_url": "https://plausible.io/js/script.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://plausible.io/js/script.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 1921,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "fathom",
+      "vendor": "Fathom",
+      "script_url": "https://cdn.usefathom.com/script.js",
+      "http_status": 200,
+      "raw_bytes": 6981,
+      "gzip_9_n_bytes": 2086,
+      "brotli_11_bytes": 1793,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 2100,
+      "total_page_transfer_bytes": 3213,
+      "request_count": 2,
+      "cookies_set": 0,
+      "dns_ms": 0.44,
+      "dns_p95_ms": 0.52,
+      "tls_ms": 21.94,
+      "tls_p95_ms": 30.57,
+      "dns_tls_ms": 22.57,
+      "dns_tls_p95_ms": 31.14,
+      "ttfb_ms": 32.16,
+      "ttfb_p95_ms": 41.37,
+      "total_fetch_ms": 32.4,
+      "total_fetch_p95_ms": 42.06,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official Fathom CDN script.js.",
+      "_detail": {
+        "effective_url": "https://cdn.usefathom.com/script.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://cdn.usefathom.com/script.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 2779,
+            "failed": false
+          },
+          {
+            "url": "https://cdn.usefathom.com/?h=http%3A%2F%2F127.0.0.1&p=%2Ffathom.html&r=&sid=ABCDEFGH&qs=%7B%7D&cid=43064934",
+            "method": "GET",
+            "resourceType": "Image",
+            "status": 200,
+            "transferBytes": 434,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "pirsch",
+      "vendor": "Pirsch",
+      "script_url": "https://api.pirsch.io/pa.js",
+      "http_status": 200,
+      "raw_bytes": 11847,
+      "gzip_9_n_bytes": 3473,
+      "brotli_11_bytes": 3025,
+      "content_encoding_served": "gzip",
+      "wire_transfer_bytes": 3531,
+      "total_page_transfer_bytes": 3963,
+      "request_count": 1,
+      "cookies_set": 0,
+      "dns_ms": 0.58,
+      "dns_p95_ms": 0.65,
+      "tls_ms": 227.25,
+      "tls_p95_ms": 325.07,
+      "dns_tls_ms": 228.02,
+      "dns_tls_p95_ms": 325.81,
+      "ttfb_ms": 438.3,
+      "ttfb_p95_ms": 534.84,
+      "total_fetch_ms": 438.44,
+      "total_fetch_p95_ms": 535.02,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official Pirsch pa.js endpoint.",
+      "_detail": {
+        "effective_url": "https://api.pirsch.io/pa.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://api.pirsch.io/pa.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 3963,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "openpanel",
+      "vendor": "OpenPanel",
+      "script_url": "https://openpanel.dev/op1.js",
+      "http_status": 200,
+      "raw_bytes": 10702,
+      "gzip_9_n_bytes": 3676,
+      "brotli_11_bytes": 3277,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 3777,
+      "total_page_transfer_bytes": 6227,
+      "request_count": 3,
+      "cookies_set": 0,
+      "dns_ms": 0.51,
+      "dns_p95_ms": 0.56,
+      "tls_ms": 23.39,
+      "tls_p95_ms": 29.87,
+      "dns_tls_ms": 24.06,
+      "dns_tls_p95_ms": 30.5,
+      "ttfb_ms": 50.39,
+      "ttfb_p95_ms": 69.45,
+      "total_fetch_ms": 50.45,
+      "total_fetch_p95_ms": 69.51,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official OpenPanel op1.js CDN endpoint.",
+      "_detail": {
+        "effective_url": "https://openpanel.dev/op1.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://openpanel.dev/op1.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 4452,
+            "failed": false
+          },
+          {
+            "url": "https://api.openpanel.dev/track",
+            "method": "POST",
+            "resourceType": "Fetch",
+            "status": 401,
+            "transferBytes": 948,
+            "failed": false
+          },
+          {
+            "url": "https://api.openpanel.dev/track",
+            "method": "OPTIONS",
+            "resourceType": "Other",
+            "status": 204,
+            "transferBytes": 827,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "umami",
+      "vendor": "Umami",
+      "script_url": "https://cloud.umami.is/script.js",
+      "http_status": 200,
+      "raw_bytes": 9490,
+      "gzip_9_n_bytes": 4226,
+      "brotli_11_bytes": 3829,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 4421,
+      "total_page_transfer_bytes": 6365,
+      "request_count": 3,
+      "cookies_set": 0,
+      "dns_ms": 0.55,
+      "dns_p95_ms": 2.3,
+      "tls_ms": 24.45,
+      "tls_p95_ms": 29.55,
+      "dns_tls_ms": 25.6,
+      "dns_tls_p95_ms": 32.01,
+      "ttfb_ms": 45.91,
+      "ttfb_p95_ms": 60.87,
+      "total_fetch_ms": 46,
+      "total_fetch_p95_ms": 60.95,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official Umami Cloud script.js endpoint.",
+      "_detail": {
+        "effective_url": "https://cloud.umami.is/script.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://cloud.umami.is/script.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 5447,
+            "failed": false
+          },
+          {
+            "url": "https://gateway.umami.is/api/send",
+            "method": "POST",
+            "resourceType": "Fetch",
+            "status": 400,
+            "transferBytes": 323,
+            "failed": false
+          },
+          {
+            "url": "https://gateway.umami.is/api/send",
+            "method": "OPTIONS",
+            "resourceType": "Other",
+            "status": 200,
+            "transferBytes": 595,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "simple-analytics",
+      "vendor": "Simple Analytics",
+      "script_url": "https://scripts.simpleanalyticscdn.com/latest.js",
+      "http_status": 200,
+      "raw_bytes": 9627,
+      "gzip_9_n_bytes": 4800,
+      "brotli_11_bytes": 4304,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 4948,
+      "total_page_transfer_bytes": 6245,
+      "request_count": 2,
+      "cookies_set": 0,
+      "dns_ms": 0.53,
+      "dns_p95_ms": 0.66,
+      "tls_ms": 24.42,
+      "tls_p95_ms": 33.7,
+      "dns_tls_ms": 25.23,
+      "dns_tls_p95_ms": 34.31,
+      "ttfb_ms": 34.59,
+      "ttfb_p95_ms": 48.11,
+      "total_fetch_ms": 34.71,
+      "total_fetch_p95_ms": 48.16,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official Simple Analytics latest.js CDN endpoint.",
+      "_detail": {
+        "effective_url": "https://scripts.simpleanalyticscdn.com/latest.js",
+        "cookie_names": [],
+        "requests": [
+          {
+            "url": "https://scripts.simpleanalyticscdn.com/latest.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 5990,
+            "failed": false
+          },
+          {
+            "url": "https://queue.simpleanalyticscdn.com/simple.gif?version=cdn_latest_13&hostname=127.0.0.1%3A35097&ua=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20HeadlessChrome%2F157.0.0.0%20Safari%2F537.36&https=false&timezone=Europe%2FBerlin&page_id=9b9b0bae-61d8-4611-bf08-0c8a53de4cf8&session_id=a085567f-ca22-41ec-a480-fb9a8d359f52&sri=false&mobile=false&brands=%5B%7B%22brand%22%3A%22Not-A.Brand%22%2C%22version%22%3A%2299%22%7D%2C%7B%22brand%22%3A%22Google%20Chrome%22%2C%22version%22%3A%22157%22%7D%2C%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22157%22%7D%5D&os_name=Linux&os_version=&path=%2Fsimple-analytics.html&viewport_width=780&viewport_height=493&language=en-US&screen_width=800&screen_height=600&unique=true&id=9b9b0bae-61d8-4611-bf08-0c8a53de4cf8&type=pageview&src=https%3A%2F%2Fscripts.simpleanalyticscdn.com%2Flatest.js&time=1797648362647",
+            "method": "GET",
+            "resourceType": "Image",
+            "status": 202,
+            "transferBytes": 255,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "matomo",
+      "vendor": "Matomo",
+      "script_url": "https://cdn.matomo.cloud/matomo.js",
+      "http_status": 200,
+      "raw_bytes": 86661,
+      "gzip_9_n_bytes": 28640,
+      "brotli_11_bytes": 24936,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 27769,
+      "total_page_transfer_bytes": 28798,
+      "request_count": 2,
+      "cookies_set": 2,
+      "dns_ms": 0.54,
+      "dns_p95_ms": 0.6,
+      "tls_ms": 25.1,
+      "tls_p95_ms": 29.75,
+      "dns_tls_ms": 25.77,
+      "dns_tls_p95_ms": 30.43,
+      "ttfb_ms": 38.68,
+      "ttfb_p95_ms": 45.7,
+      "total_fetch_ms": 39.74,
+      "total_fetch_p95_ms": 45.81,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 0,
+      "tbt_delta_ms": 0,
+      "script_eval_ms": 0,
+      "notes": "Official Matomo Cloud standard matomo.js (core tracker without demo-only plugins).",
+      "_detail": {
+        "effective_url": "https://cdn.matomo.cloud/matomo.js",
+        "cookie_names": [
+          "_pk_id.1.dc78",
+          "_pk_ses.1.dc78"
+        ],
+        "requests": [
+          {
+            "url": "https://cdn.matomo.cloud/matomo.js",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 28315,
+            "failed": false
+          },
+          {
+            "url": "https://cdn.matomo.cloud/matomo.php?action_name=Analytics%20Script%20Benchmark&idsite=1&rec=1&r=487338&h=3&m=47&s=1&url=http%3A%2F%2F127.0.0.1%3A35097%2Fmatomo.html&_id=8c791643da03ef13&_idn=1&send_image=0&_refts=0&pv_id=Dl6MwJ&pf_net=0&pf_srv=0&pf_tfr=1&pf_dm1=4&uadata=%7B%22formFactors%22%3A%5B%22Desktop%22%5D%2C%22fullVersionList%22%3A%5B%7B%22brand%22%3A%22Not-A.Brand%22%2C%22version%22%3A%2299.0.0.0%22%7D%2C%7B%22brand%22%3A%22Google%20Chrome%22%2C%22version%22%3A%22157.0.8103.78%22%7D%2C%7B%22brand%22%3A%22Chromium%22%2C%22version%22%3A%22157.0.8103.78%22%7D%5D%2C%22mobile%22%3Afalse%2C%22model%22%3A%22%22%2C%22platform%22%3A%22Linux%22%2C%22platformVersion%22%3A%22%22%7D&pdf=1&qt=0&realp=0&wma=0&fla=0&java=0&ag=0&cookie=1&res=800x600",
+            "method": "POST",
+            "resourceType": "Ping",
+            "status": 404,
+            "transferBytes": 483,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          0,
+          1.5,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "vendor_id": "ga4",
+      "vendor": "Google Analytics 4 (gtag.js)",
+      "script_url": "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX",
+      "http_status": 200,
+      "raw_bytes": 452160,
+      "gzip_9_n_bytes": 157975,
+      "brotli_11_bytes": 131495,
+      "content_encoding_served": "br",
+      "wire_transfer_bytes": 156726,
+      "total_page_transfer_bytes": 160737,
+      "request_count": 2,
+      "cookies_set": 2,
+      "dns_ms": 0.55,
+      "dns_p95_ms": 0.72,
+      "tls_ms": 23.04,
+      "tls_p95_ms": 27.91,
+      "dns_tls_ms": 23.7,
+      "dns_tls_p95_ms": 29.25,
+      "ttfb_ms": 54.5,
+      "ttfb_p95_ms": 60.74,
+      "total_fetch_ms": 96.4,
+      "total_fetch_p95_ms": 104.46,
+      "tbt_baseline_ms": 0,
+      "tbt_vendor_ms": 67,
+      "tbt_delta_ms": 67,
+      "script_eval_ms": 133.64,
+      "notes": "Canonical placeholder measurement ID G-XXXXXXXXXX; real properties with Ads/GTM tags may be larger.",
+      "_detail": {
+        "effective_url": "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX",
+        "cookie_names": [
+          "_ga_XXXXXXXXXX",
+          "_ga"
+        ],
+        "requests": [
+          {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX",
+            "method": "GET",
+            "resourceType": "Script",
+            "status": 200,
+            "transferBytes": 160181,
+            "failed": false
+          },
+          {
+            "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-XXXXXXXXXX&gtm=45je6cg1z8d_G-XXXXXXXXXXza208xf1&_p=1797648478790&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&cid=1294101402.1797648479&frm=0&pscdl=noapi&rcb=12&sr=800x600&uaa=x86&uab=64&uafvl=Not-A.Brand%3B99.0.0.0%7CGoogle%2520Chrome%3B157.0.8103.78%7CChromium%3B157.0.8103.78&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120385423~125040403~125040411&sid=1797648478&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Fga4.html&dt=Analytics%20Script%20Benchmark&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=150",
+            "method": "POST",
+            "resourceType": "Fetch",
+            "status": 204,
+            "transferBytes": 556,
+            "failed": false
+          }
+        ],
+        "tbt_runs_ms": [
+          57,
+          60,
+          68,
+          73,
+          67
+        ]
+      }
+    }
+  ]
+}
